@@ -1,0 +1,20 @@
+# Settings reported in the PMC-Net manuscript.
+# The central architecture implementation is withheld until acceptance.
+architecture:
+  cascades: 3
+  feature_channels: 36
+  wavelet_levels: 2
+  rstb_layers: 5
+  window_size: 8
+  attention_heads: 6
+  wavelet: haar
+
+training:
+  optimizer: Adam
+  updates: 200000
+  batch_size: 1
+  initial_learning_rate: 2.0e-4
+  learning_rate_decay_step: 100000
+  learning_rate_decay_factor: 0.5
+  image_loss_weight: 15
+  spectral_loss_weight: 1

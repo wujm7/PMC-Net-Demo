@@ -1,0 +1,19 @@
+# Python build artifacts
+__pycache__/
+*.py[cod]
+
+# Data and trained model artifacts
+checkpoints/
+datasets/
+mrdata/
+trainsets/
+testsets/
+*.mat
+*.npy
+*.pth
+*.pt
+
+# Local development files
+.idea/
+.vscode/
+.DS_Store
